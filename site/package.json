@@ -10,7 +10,7 @@
 	},
 	"dependencies": {
 		"@astrojs/sitemap": "3.7.4",
-		"astro": "7.4.4"
+		"astro": "7.4.13"
 	},
 	"devDependencies": {
 		"fontkit": "^2.0.4",
